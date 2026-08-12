@@ -1,0 +1,39 @@
+‎#EXTM3U
+‎
+‎============================================
+‎BURKINA FASO & AFRIQUE (Chaînes Légales)
+‎============================================
+‎
+‎#EXTINF:-1 tvg-logo="https://www.rtb.bf/wp-content/uploads/2021/09/logo-rtb.png" group-title="Burkina Faso", RTB - Radio Télévision du Burkina
+‎https://rtblive.bf/hls/stream.m3u8
+‎
+‎#EXTINF:-1 tvg-logo="https://www.rti.ci/assets/images/logo.png" group-title="Afrique", RTI 1 (Côte d'Ivoire)
+‎https://live.rti.ci/hls/rti1/index.m3u8
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TV5Monde_logo.svg/1200px-TV5Monde_logo.svg.png" group-title="Afrique / International", TV5 Monde Afrique
+‎https://ott.tv5monde.com/Content/HLS/Live/channel(afrique)/stream.m3u8
+‎
+‎============================================
+‎EUROPE & INFORMATION INTERNATIONALE
+‎============================================
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/France24.svg/1200px-France24.svg.png" group-title="Europe - Info", France 24 Français
+‎https://static.france24.com/live/F24_FR_PAD_HLS/live_tv/index.m3u8
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Deutsche_Welle_2012.svg/1200px-Deutsche_Welle_2012.svg.png" group-title="Europe - Info", DW Français (Allemagne)
+‎https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Euronews_logo_2016.svg/1200px-Euronews_logo_2016.svg.png" group-title="Europe - Info", Euronews Français
+‎https://euronews-euronews-french-1-be.samsung.wurl.tv/manifest/playlist.m3u8
+‎
+‎============================================
+‎AMÉRIQUE & ASIE
+‎============================================
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/VOA_logo.svg/1200px-VOA_logo.svg.png" group-title="Amérique", VOA - Voice of America (USA)
+‎https://voa-ingest.akamaized.net/hls/live/2033621/voa_tv_01/index.m3u8
+‎
+‎#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/NHK_World.svg/1200px-NHK_World.svg.png" group-title="Asie", NHK World Japan (Japon)
+‎https://nhkworld.akamaized.net/hls/live/2000394/nhkworld/gs/hls/master.m3u8
+‎
+‎
